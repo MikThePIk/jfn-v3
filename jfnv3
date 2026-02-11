@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         Blooket hacks
+// @namespace    http://tampermonkey.net/
 // @version      1.6.0
-// @author       MikThePik
+// @author       rydenvr
 // @license      MIT
 // @description  THE BEST
 // @match        *://*.blooket.com/*
